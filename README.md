@@ -125,9 +125,15 @@ There are close to 30 tools in total. See the developer docs in the source repos
 
 ## Credits
 
-- Clawd Tank by Marcio Granzotto for the crab mascot pixel art and SVG animations.
-- Fonts: Be Vietnam Pro and Handjet, both under the SIL Open Font License (see `licenses/`).
-- Claude Computer Use by Anthropic for the agent loop concept (screenshot, observe, decide, act).
+Crab would look a lot sadder without other people's art. Thank you!
+
+- **Clawd**, the little crab, is the mascot of Claude Code by [Anthropic](https://www.anthropic.com). The character belongs to them. This is a fan project, not made or endorsed by Anthropic.
+- **[Clawd Tank](https://github.com/marciogranzotto/clawd-tank)** by Marcio Granzotto Rodrigues: the pixel crab in the panel header and the SVG animations (MIT, see `licenses/`).
+- **Crab stickers** (chef, DJ, skater, king and friends): fan art of Clawd, taken from my game [Anh Hùng Bàn Phím](https://github.com/Hert4/anh-hung-ban-phim).
+- **Fonts**: [Be Vietnam Pro](https://fonts.google.com/specimen/Be+Vietnam+Pro) and [Handjet](https://fonts.google.com/specimen/Handjet), both under the SIL Open Font License (see `licenses/`).
+- **Claude Computer Use** by Anthropic, for the idea of the agent loop.
+
+Is some of this yours, and the credit is missing or wrong, or you would rather not see it here? Please [open an issue](https://github.com/Hert4/crab-agent-extension/issues) and I will fix it or take it out.
 
 ## License
 
