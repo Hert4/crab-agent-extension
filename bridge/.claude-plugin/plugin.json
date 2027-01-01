@@ -1,0 +1,8 @@
+{
+  "name": "crab-agent",
+  "version": "1.0.0",
+  "description": "Give browser tasks to Crab-Agent, the AI agent in your Chrome",
+  "author": { "name": "Hert4" },
+  "homepage": "https://github.com/Hert4/crab-agent-extension",
+  "license": "MIT"
+}

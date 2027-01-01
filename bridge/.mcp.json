@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "crab": { "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/crab.mjs"] }
+  }
+}

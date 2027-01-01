@@ -1,6 +1,6 @@
 # Crab-Agent
 
-![Version](https://img.shields.io/badge/version-3.0.0-7c3aed?style=flat-square)
+![Version](https://img.shields.io/badge/version-3.1.0-7c3aed?style=flat-square)
 ![Chrome](https://img.shields.io/badge/Chrome-MV3-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 ![Status](https://img.shields.io/badge/status-stable-success?style=flat-square)
@@ -77,6 +77,15 @@ See [Memory and Rules](documents/memory-and-rules.md) for the full guide.
 Schedule tasks to run once at a future time, or on a recurring cron schedule. Tasks run headlessly through Chrome alarms and survive browser restarts.
 
 See [Scheduling](documents/scheduling.md) for the full guide.
+
+## Claude Code and Codex
+
+Give Crab tasks from Claude Code or Codex: it does the browser work in your Chrome, in its own tab, and reports back. Off by default. See the [guide](documents/claude-code-and-codex.md).
+
+```
+claude plugin marketplace add Hert4/crab-agent-extension
+claude plugin install crab-agent@crab-agent
+```
 
 ## LLM Providers
 

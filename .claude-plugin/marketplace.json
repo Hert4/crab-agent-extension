@@ -1,0 +1,7 @@
+{
+  "name": "crab-agent",
+  "owner": { "name": "Hert4" },
+  "plugins": [
+    { "name": "crab-agent", "source": "./bridge", "description": "Give browser tasks to Crab-Agent, the AI agent in your Chrome" }
+  ]
+}

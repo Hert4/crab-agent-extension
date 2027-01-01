@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "crab": { "command": "node", "args": ["./crab.mjs"], "cwd": "." }
+  }
+}
