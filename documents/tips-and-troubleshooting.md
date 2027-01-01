@@ -41,13 +41,13 @@ Crab will work out: go to google.com, type the query, read the result, respond.
 
 ## Permission Modes
 
-| Mode | When to use it |
+| Mode | What it does |
 |---|---|
-| **Ask** (default) | Most users. Crab asks before acting on new domains |
-| **Auto** | When you trust the task fully and want zero interruptions |
-| **Strict** | When working with sensitive pages (banking, admin panels) |
+| **Ask on sensitive sites** (default) | Asks once per site before acting on sign-in, bank and payment sites |
+| **Ask every time** | Asks before every action that changes or opens a page. Scheduled tasks cannot act in this mode |
+| **Never ask** | Runs without prompting |
 
-Change in **Settings**, then **Permission Mode**.
+Change it in **Settings**, then **How it works**.
 
 ## Common Errors and Fixes
 
@@ -65,9 +65,8 @@ Each provider has its own model IDs.
 
 | Provider | Sample model |
 |---|---|
-| Anthropic | `claude-sonnet-4-6` |
-| OpenAI | `gpt-4o` |
-| Google | `gemini-2.5-pro` |
+| Anthropic | `claude-sonnet-5-6` |
+| OpenRouter | `anthropic/claude-sonnet-5.6` |
 
 Check the [Providers](providers.md) guide for the correct IDs.
 
@@ -99,7 +98,7 @@ Check the [Providers](providers.md) guide for the correct IDs.
 
 | Action | Detail |
 |---|---|
-| Cancel | Stop the current task with the Cancel button |
+| Cancel | Stop the current task with the **Stop** button |
 | Rephrase | Make the request more specific |
 | Diagnose visually | Ask "Take a screenshot and tell me what you see" |
 | Login required | Crab cannot bypass logins or CAPTCHAs |
@@ -144,9 +143,9 @@ That did not work. Try clicking the other button.
 
 Repeat a task more than twice? Record it as a [workflow](workflows.md). Next time, Crab replays it instantly.
 
-### Use Context Rules for Tricky Sites
+### Use Site Rules for Tricky Sites
 
-If a site has unusual UI patterns (hidden buttons, required scrolling, popups), add a [context rule](memory-and-rules.md). Crab will handle it correctly every time.
+If a site has unusual UI patterns (hidden buttons, required scrolling, popups), add a [site rule](memory-and-rules.md). Crab will handle it correctly every time.
 
 ## Limitations
 
@@ -163,8 +162,7 @@ If a site has unusual UI patterns (hidden buttons, required scrolling, popups), 
 
 | Tip | Benefit |
 |---|---|
-| Use a capable model | Claude Sonnet 4.6 or GPT-4o give the best results |
+| Use a capable model | Claude Sonnet 5.6 or Opus 5.6 give the best results |
 | Close unused tabs | Less memory load and faster screenshots |
-| Keep pages loaded | Avoid navigating away while Crab is working |
+| Work in another tab | Crab keeps its own tab. Just do not close or navigate that one |
 | Be patient | Multi-step tasks take time, each step is one LLM call |
-| Use Quick Mode | Available with Anthropic; faster for simple tasks |

@@ -64,16 +64,17 @@ Every Monday at 9am, open Jira and list my assigned tickets
 | Step | What happens |
 |---|---|
 | 1 | You describe the task and a time (for example, "in 5 minutes do X") |
-| 2 | Crab parses the time expression and creates a Chrome Alarm |
+| 2 | Crab works out the time and creates a Chrome Alarm |
 | 3 | The alarm fires at the scheduled time |
-| 4 | Crab opens the side panel and runs the task |
-| 5 | A notification confirms "Scheduled task running: ..." |
+| 4 | Crab runs the task in a tab of its own, in the background |
+| 5 | The result is added to the chat that created the schedule |
 
 ### Reliability
 
 | Property | Detail |
 |---|---|
 | Engine | Chrome Alarms API |
+| Failed run | A recurring task keeps its next runs |
 | Side panel | Not required to stay open |
 | Restarts | Alarms persist across browser restarts |
 | Required | The extension must remain installed and enabled |
@@ -90,7 +91,7 @@ Show my scheduled tasks
 Cancel the reminder I set for tomorrow
 ```
 
-Scheduled tasks also appear in the side panel when created, with a confirmation showing the exact scheduled time.
+The **Schedule** view in the menu lists what is coming up and what has finished. You can cancel or delete tasks there.
 
 ## Tips
 

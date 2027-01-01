@@ -16,13 +16,13 @@ Workflows let you record a sequence of browser actions and replay it later. Thin
 
 ## Recording a Workflow
 
-1. Click the **Workflows** tab in the side panel.
-2. Click the **Record** button. A red bar appears at the top of the page.
+1. Open the menu and choose **Workflows**.
+2. Click **Record a task**. A bar in the panel shows that it is recording.
 3. Perform your actions normally (click, type, navigate).
 4. Click **Stop** when finished.
 5. A save dialog appears. Name your workflow and save it.
 
-> Everything you do while recording is captured: clicks, typing, scrolling, form submissions, and page navigations.
+> Everything you do while recording is captured: clicks, typing, scrolling, form submissions, and page navigations. Passwords are the exception: they are never stored, and Crab asks for them when it replays the workflow.
 
 ## What Gets Captured
 
@@ -86,7 +86,7 @@ Run my "Weekly Report Export" workflow
 
 ## Managing Workflows
 
-- View all saved workflows in the **Workflows** tab.
+- View all saved workflows in the **Workflows** view.
 - Delete workflows you no longer need.
 - Workflows persist across sessions in your browser's local storage.
 

@@ -1,11 +1,15 @@
 # Crab-Agent
 
-![Version](https://img.shields.io/badge/version-2.3.0-7c3aed?style=flat-square)
+![Version](https://img.shields.io/badge/version-3.0.0-7c3aed?style=flat-square)
 ![Chrome](https://img.shields.io/badge/Chrome-MV3-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 ![Status](https://img.shields.io/badge/status-stable-success?style=flat-square)
 
 A Chrome extension that turns your browser into an AI agent. Type a command in plain language and the agent clicks, types, navigates, reads pages, and finishes the task for you.
+
+It works in its own tab. You keep browsing in yours, and look over whenever you like.
+
+![The side panel: start screen, working, and waiting for an answer](documents/images/panel.png)
 
 ## Documentation
 
@@ -34,19 +38,23 @@ New to Crab-Agent? Start with the guides below.
 
 Open the side panel on any page, type what you want done, and send. The agent will:
 
-1. Take a screenshot of the active tab.
+1. Take a screenshot of the tab you sent the message from. That becomes its tab.
 2. Read the page DOM and accessibility tree.
 3. Call the LLM with the screenshot and page context.
 4. Execute the chosen action (click, type, scroll, navigate).
 5. Repeat until the task is complete.
 
+Switch tabs freely meanwhile. The bar at the bottom of the panel shows which tab the agent is in, takes you there with one click, and has the Stop button.
+
 ## Permission Modes
 
 | Mode | Description |
 |---|---|
-| **Ask** (default) | Prompts before acting on a new domain |
-| **Auto** | Runs automatically without prompting |
-| **Strict** | Asks before every action |
+| **Ask on sensitive sites** (default) | Asks once per site before acting on sign-in, bank and payment sites |
+| **Ask every time** | Asks before every action that changes or opens a page. Scheduled tasks cannot act in this mode |
+| **Never ask** | Runs without prompting |
+
+A confirmation dialog that the page shows because of the agent's own click is accepted, and the agent is told about it.
 
 ## Workflows
 
@@ -70,16 +78,12 @@ Schedule tasks to run once at a future time, or on a recurring cron schedule. Ta
 
 See [Scheduling](documents/scheduling.md) for the full guide.
 
-## Quick Mode
-
-Enable Quick Mode in Settings for lower-latency execution on simple tasks. The agent uses compact text commands instead of structured tool calls. Best for quick navigation, clicks, and short lookups.
-
 ## LLM Providers
 
 | Provider | Notes |
 |---|---|
-| **Anthropic** | Best tool-use accuracy. Recommend Claude Sonnet 4.6 or higher |
-| **OpenAI** | Strong general performance with GPT-4o or o3 |
+| **Anthropic** | Best tool-use accuracy. Recommend Claude Sonnet 5.6 or Opus 5.6 |
+| **OpenAI** | Strong general performance across recent GPT models |
 | **Google Gemini** | Good balance of speed and quality |
 | **OpenRouter** | One key, many models (Claude, GPT, Gemini, Llama, and more) |
 | **Ollama** | Local and free; full privacy |
@@ -90,7 +94,7 @@ See [Providers](documents/providers.md) for setup instructions and model recomme
 
 ## Recommended Models
 
-Crab-Agent is extensively tested with **Claude Sonnet 4.6**, **Claude Opus 4.x** and **Gemini-3.5-Flash**,. Top-tier models give the fewest hallucinated tool calls, the strongest multi-step planning, and the best handling of edge cases.
+Top-tier models give the fewest hallucinated tool calls, the strongest multi-step planning, and the best handling of edge cases.
 
 Smaller or older models can still work for simple tasks but tend to make more mistakes on long sequences.
 
@@ -104,9 +108,9 @@ The agent picks the right tool at each step. Categories below.
 | Page | read DOM, find element, extract text, read console, inspect network, fill form |
 | File | upload, download, image upload |
 | Advanced | JavaScript execution, canvas toolkit, code editor, document generator (DOCX, HTML), GIF recorder, SVG visualizer |
-| Agent | memory CRUD, rule suggestion, plan updates, task scheduling, workflow execution |
+| Agent | memory CRUD, rule suggestion, task scheduling, workflow execution |
 
-There are 30+ tools in total. See the developer docs in the source repository for the full list.
+There are close to 30 tools in total. See the developer docs in the source repository for the full list.
 
 ## Tech Stack
 
@@ -122,6 +126,7 @@ There are 30+ tools in total. See the developer docs in the source repository fo
 ## Credits
 
 - Clawd Tank by Marcio Granzotto for the crab mascot pixel art and SVG animations.
+- Fonts: Be Vietnam Pro and Handjet, both under the SIL Open Font License (see `licenses/`).
 - Claude Computer Use by Anthropic for the agent loop concept (screenshot, observe, decide, act).
 
 ## License

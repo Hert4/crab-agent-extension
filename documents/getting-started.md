@@ -17,12 +17,13 @@ Click the Crab-Agent icon. The side panel opens on the right side of your browse
 
 ## Set Up Your API Key
 
-1. Click the **Settings** tab (gear icon) at the bottom of the side panel.
+1. Open the menu in the top-right corner of the side panel and choose **Settings**.
 2. Choose a **Provider** (Anthropic, OpenAI, Google Gemini, and so on).
-3. Type your model ID in the **Model** field (for example `claude-sonnet-4-6`).
-4. Paste your **API Key**.
-5. Click **Test Connection** to verify it works.
-6. Click **Save Settings**.
+3. Paste your **API key**.
+4. Choose a **Model**.
+5. Click **Test connection** to verify it works.
+
+Changes are saved as you make them.
 
 > No API key on hand? Pick **ChatGPT (Sign in)** as the provider. It authenticates against your ChatGPT account through OAuth, no key required.
 
@@ -46,6 +47,8 @@ When you send a task, Crab runs a loop:
 | 4 | Click, type, scroll, or navigate |
 | 5 | Repeat until the task is complete |
 
+Crab does all this in the tab you sent the task from. You can switch to another tab and keep working: Crab stays in its own and never takes your screen.
+
 You can watch the progress live. Each action appears in the side panel as it happens.
 
 ## Follow-Up Messages
@@ -60,15 +63,13 @@ Now open the first result
 Summarize what this page says
 ```
 
-## Pause, Resume, Cancel
+## While Crab Is Working
 
-While Crab is working:
-
-| Control | What it does |
+| You want to | Do this |
 |---|---|
-| Pause | Stops execution at the next safe step |
-| Resume | Continues from where Crab paused |
-| Stop | Cancels the task entirely |
+| See what it is doing | Click the tab name at the bottom of the panel |
+| Add or correct something | Type it and send: Crab reads it before its next step |
+| Stop it | Click **Stop** in the panel or on the page |
 
 ## Next Steps
 

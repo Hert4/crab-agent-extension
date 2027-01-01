@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Crab-Agent",
-  "version": "2.4.0",
+  "version": "3.0.0",
   "description": "AI Browser Agent",
   "icons": {
     "16": "icons/icon16.png",
@@ -15,6 +15,7 @@
     "activeTab",
     "scripting",
     "storage",
+    "unlimitedStorage",
     "debugger",
     "webNavigation",
     "sidePanel",
@@ -38,8 +39,8 @@
     },
     "open-workflows": {
       "suggested_key": {
-        "default": "Ctrl+Shift+W",
-        "mac": "Command+Shift+W"
+        "default": "Ctrl+Shift+U",
+        "mac": "Command+Shift+U"
       },
       "description": "Open workflows panel"
     }
@@ -65,7 +66,7 @@
   "content_scripts": [
     {
       "js": [
-        "assets/BaxMRxp2.js"
+        "assets/CHZ4FLE8.js"
       ],
       "matches": [
         "<all_urls>"
@@ -85,7 +86,7 @@
     },
     {
       "js": [
-        "assets/W5E5Tz_9.js"
+        "assets/By6Me_uG.js"
       ],
       "matches": [
         "<all_urls>"
@@ -119,9 +120,9 @@
         "lib/workflowParameterizer.js",
         "lib/workflowPlayer.js",
         "animations/*.svg",
-        "assets/BaxMRxp2.js",
+        "assets/CHZ4FLE8.js",
         "assets/BN6BWhrr.js",
-        "assets/W5E5Tz_9.js"
+        "assets/By6Me_uG.js"
       ],
       "use_dynamic_url": false
     }

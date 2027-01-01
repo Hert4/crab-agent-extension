@@ -9,9 +9,9 @@ Crab supports multiple AI providers. Pick one based on your needs: performance, 
 
 | Provider | API Key | Best Models | Strengths |
 |---|:---:|---|---|
-| **Anthropic** | Yes | `claude-sonnet-4-6`, `claude-opus-4-6` | Best tool-use accuracy, fewest errors |
-| **OpenAI** | Yes | `gpt-4o`, `o3` | Strong general performance |
-| **Google Gemini** | Yes | `gemini-2.5-pro`, `gemini-2.0-flash` | Good balance of speed and quality |
+| **Anthropic** | Yes | `claude-sonnet-5-6`, `claude-opus-5-6` | Best tool-use accuracy, fewest errors |
+| **OpenAI** | Yes | See the list in Settings | Strong general performance |
+| **Google Gemini** | Yes | See the list in Settings | Good balance of speed and quality |
 | **OpenRouter** | Yes | Any model via the gateway | Access many models with one key |
 | **Ollama** | No | `llama3.1`, `qwen2.5`, `mistral` | Free, local, full privacy |
 | **OpenAI-Compatible** | Varies | Any compatible endpoint | Flexible, works with most providers |
@@ -24,32 +24,32 @@ Crab supports multiple AI providers. Pick one based on your needs: performance, 
 1. Go to [console.anthropic.com](https://console.anthropic.com) and open **API Keys**.
 2. Create a new key (starts with `sk-ant-...`).
 3. In Crab Settings: Provider is **Anthropic**, paste your key.
-4. Model: type `claude-sonnet-4-6` (recommended).
-5. Click **Test Connection**, then **Save**.
+4. Model: choose Claude Sonnet 5.6 or Opus 5.6.
+5. Click **Test connection**. Changes are saved as you make them.
 
 ### OpenAI
 
 1. Go to [platform.openai.com](https://platform.openai.com) and open **API Keys**.
 2. Create a new key (starts with `sk-...`).
 3. In Crab Settings: Provider is **OpenAI**, paste your key.
-4. Model: type `gpt-4o` or `o3`.
-5. Click **Test Connection**, then **Save**.
+4. Model: choose one from the list.
+5. Click **Test connection**. Changes are saved as you make them.
 
 ### Google Gemini
 
 1. Go to [aistudio.google.com](https://aistudio.google.com) and click **Get API Key**.
 2. Create a key (starts with `AIza...`).
 3. In Crab Settings: Provider is **Google Gemini**, paste your key.
-4. Model: type `gemini-2.5-pro`.
-5. Click **Test Connection**, then **Save**.
+4. Model: choose one from the list.
+5. Click **Test connection**. Changes are saved as you make them.
 
 ### OpenRouter
 
 1. Go to [openrouter.ai](https://openrouter.ai) and open **Keys**.
 2. Create a new key (starts with `sk-or-...`).
 3. In Crab Settings: Provider is **OpenRouter**, paste your key.
-4. Model: type any model path, for example `anthropic/claude-sonnet-4-6`.
-5. Click **Test Connection**, then **Save**.
+4. Model: type any model path, for example `anthropic/claude-sonnet-5.6`.
+5. Click **Test connection**. Changes are saved as you make them.
 
 > OpenRouter is a gateway. One API key gives you access to Claude, GPT, Gemini, Llama, and many more models. See [openrouter.ai/models](https://openrouter.ai/models) for the full list.
 
@@ -59,9 +59,9 @@ Crab supports multiple AI providers. Pick one based on your needs: performance, 
 2. Pull a model: `ollama pull llama3.1`.
 3. Start the server: `ollama serve`.
 4. In Crab Settings: Provider is **Ollama (Local)**.
-5. Base URL: `http://localhost:11434` (default).
+5. Address: `http://localhost:11434` (default).
 6. Model: type the model name, for example `llama3.1`.
-7. Click **Save**. No API key needed.
+7. Click **Test connection**. No API key needed.
 
 > Ollama runs entirely on your machine. Data never leaves your computer.
 
@@ -69,11 +69,11 @@ Crab supports multiple AI providers. Pick one based on your needs: performance, 
 
 For any API that follows the OpenAI chat completions format.
 
-1. In Crab Settings: Provider is **OpenAI-Compatible**.
-2. Enter the **Base URL** (for example `https://your-api.com/v1`).
+1. In Crab Settings: Provider is **Other (OpenAI-compatible)**.
+2. Enter the **Address** (for example `https://your-api.com/v1`).
 3. Enter your **API Key** (if required).
 4. Model: type the model ID.
-5. Click **Test Connection**, then **Save**.
+5. Click **Test connection**. Changes are saved as you make them.
 
 Works with Together AI, Groq, Mistral, Azure OpenAI, and others.
 
@@ -98,11 +98,11 @@ Usage limits depend on your plan:
 
 ### Best Overall
 
-**Claude Sonnet 4.6** (`claude-sonnet-4-6`) via Anthropic. Best balance of accuracy, speed, and cost for browser automation.
+**Claude Sonnet 5.6** (`claude-sonnet-5-6`) via Anthropic. Best balance of accuracy, speed, and cost for browser automation.
 
 ### Best Quality
 
-**Claude Opus 4.6** (`claude-opus-4-6`) via Anthropic. Most capable model. Handles complex multi-step tasks with the fewest errors.
+**Claude Opus 5.6** (`claude-opus-5-6`) via Anthropic. Most capable model. Handles complex multi-step tasks with the fewest errors.
 
 ### Best Free Option
 
@@ -112,24 +112,12 @@ Usage limits depend on your plan:
 
 **ChatGPT (Sign in)**. Uses your existing ChatGPT subscription. No extra cost if you already pay for Plus or Pro.
 
-## Quick Mode
-
-When using Anthropic, you can enable **Quick Mode** for faster responses on simple tasks.
-
-| Setting | Effect |
-|---|---|
-| Tool schemas | Not sent to the LLM |
-| Stop sequences | Used in place of structured tool calls |
-| Extra header | `effort: low` for faster inference |
-
-Best for simple clicks, navigation, and quick lookups. Not recommended for complex multi-step tasks.
-
 ## Tips
 
 | Tip | Why |
 |---|---|
 | Start with Anthropic Claude | Best tool-use support if you are unsure |
-| Run **Test Connection** | Catches most setup errors before the first task |
+| Run **Test connection** | Catches most setup errors before the first task |
 | Watch your API credits | Tasks that run out mid-flight produce errors |
 | Try OpenRouter | Quickly experiment with different models on one key |
 | The Model field accepts any ID | You are not limited to the listed suggestions |

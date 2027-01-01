@@ -1,4 +1,4 @@
-# Memory and Context Rules
+# Memory and Site Rules
 
 ![Guide](https://img.shields.io/badge/guide-memory%20%26%20rules-7c3aed?style=flat-square)
 ![Feature](https://img.shields.io/badge/feature-persistent%20learning-blue?style=flat-square)
@@ -29,7 +29,7 @@ After each task, Crab pulls useful information out of the conversation:
 
 You do not need to do anything. This happens in the background.
 
-## Context Rules
+## Site Rules
 
 Context rules are per-domain hints that tell Crab how to interact with a specific website.
 
@@ -47,15 +47,15 @@ Rather than explaining each quirk every time, save it as a rule.
 
 ### Adding Rules Manually
 
-1. Go to **Settings** and scroll to **Context Rules**.
-2. Click **Add**.
+1. Open the menu and choose **Site rules**.
+2. Click **Add a rule**.
 3. Enter the **domain** (for example `github.com` or `*.google.com`).
 4. Write a **note for the AI** (for example "The comment box requires clicking the Write tab first").
 5. Click **Save**.
 
 ### AI-Suggested Rules
 
-Sometimes Crab notices a pattern and offers to save a rule. You see a banner reading "AI suggests saving a rule". Click **Save this rule** to keep it or **Dismiss** to ignore.
+Sometimes Crab notices a pattern and offers to save a rule. It shows the rule in the chat, and you decide whether to save it.
 
 ### How Rules Are Used
 
@@ -74,22 +74,22 @@ During a dream, duplicate entries are merged, outdated information is removed, a
 
 You can trigger it manually:
 
-1. Go to **Settings** and open **Agent Memory**.
-2. Click **Consolidate Now**.
+1. Go to **Settings** and open **Memory**.
+2. Click **Tidy up**.
 
 ## Managing Memory
 
 ### View Memories
 
-Open **Settings** and then **Agent Memory**. Entries are grouped by domain.
+Open **Settings** and then **Memory**. Entries are grouped by site.
 
 ### Delete Entries
 
-Click the X next to any entry to remove it.
+Click the trash icon next to any entry to remove it.
 
 ### Clear All
 
-Click the trash icon to clear every entry. You will be asked to confirm.
+Click **Delete all** to clear every entry. You will be asked to confirm.
 
 ### Export and Import
 
@@ -101,7 +101,7 @@ Click the trash icon to clear every entry. You will be asked to confirm.
 
 ### Enable or Disable
 
-Toggle **Enable Memory** on or off in Settings. When disabled, Crab does not save or recall anything.
+Turn **Remember things between tasks** on or off in Settings. When disabled, Crab does not save or recall anything.
 
 ## Tips
 
