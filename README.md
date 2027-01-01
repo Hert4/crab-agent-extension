@@ -1,6 +1,6 @@
 # Crab-Agent
 
-![Version](https://img.shields.io/badge/version-3.1.0-7c3aed?style=flat-square)
+![Version](https://img.shields.io/badge/version-3.2.0-7c3aed?style=flat-square)
 ![Chrome](https://img.shields.io/badge/Chrome-MV3-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 ![Status](https://img.shields.io/badge/status-stable-success?style=flat-square)
@@ -22,6 +22,7 @@ New to Crab-Agent? Start with the guides below.
 | [Workflows](documents/workflows.md) | Record and replay browser actions like macros |
 | [Memory and Rules](documents/memory-and-rules.md) | How Crab learns and remembers across sessions |
 | [Scheduling](documents/scheduling.md) | Timers, reminders, and recurring tasks |
+| [Helper Crabs](documents/helper-crabs.md) | Several crabs that read and compare at the same time |
 | [Canvas and Design](documents/canvas-and-design.md) | Posters, generative art, and Figma or Miro workflows |
 | [Providers](documents/providers.md) | Choose and set up your AI provider |
 | [Tips and Troubleshooting](documents/tips-and-troubleshooting.md) | Best practices, common errors, and fixes |
@@ -29,7 +30,7 @@ New to Crab-Agent? Start with the guides below.
 ## Installation
 
 1. Download or clone this repository.
-2. Open `chrome://extensions` and enable **Developer mode**.
+2. Open `chrome://extensions` (Chrome 116 or newer) and enable **Developer mode**.
 3. Click **Load unpacked** and select the repository folder.
 4. Open any website, then click the Crab-Agent icon to open the side panel.
 5. Go to **Settings** and enter your chosen provider's API key, or pick **ChatGPT (Sign in)** to authenticate with OAuth.
@@ -77,6 +78,10 @@ See [Memory and Rules](documents/memory-and-rules.md) for the full guide.
 Schedule tasks to run once at a future time, or on a recurring cron schedule. Tasks run headlessly through Chrome alarms and survive browser restarts.
 
 See [Scheduling](documents/scheduling.md) for the full guide.
+
+## Helper Crabs
+
+For jobs with separate parts, such as comparing five products, Crab can call in helpers. Each one reads in its own background tab, they share notes, and Crab puts the answer together. Off by default. See the [guide](documents/helper-crabs.md).
 
 ## Claude Code and Codex
 

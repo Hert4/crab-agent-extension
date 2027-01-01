@@ -102,6 +102,11 @@ Check the [Providers](providers.md) guide for the correct IDs.
 | Rephrase | Make the request more specific |
 | Diagnose visually | Ask "Take a screenshot and tell me what you see" |
 | Login required | Crab cannot bypass logins or CAPTCHAs |
+| Slow or small model | Crab cuts off a model that repeats itself, and says in the chat when a request failed and is tried again. If it happens a lot, pick a stronger model |
+
+### "It was cut off in the middle"
+
+Chrome or the extension was restarted during a task. Press **Continue**: Crab still knows what it found and goes on from there. Helpers that were at work have to start again.
 
 ### Extension not responding
 
